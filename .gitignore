@@ -1,0 +1,25 @@
+﻿# Пароли и секреты
+.env
+*.secret
+*.key
+*.pem
+credentials.json
+forwarding.secret
+secrets/
+
+# Миры (слишком большие для Git)
+worlds/
+world/
+world_nether/
+world_the_end/
+*.schem
+
+# Логи
+logs/
+*.log
+
+# Временные файлы
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
